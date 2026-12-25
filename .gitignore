@@ -1,0 +1,8 @@
+/build/
+/siskin.exe
+/SDL3.dll
+/.vscode/
+/src/*.exe
+/src/*.obj
+/src/*.pdb
+/src/*.ilk

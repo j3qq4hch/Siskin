@@ -1,0 +1,12 @@
+[submodule "Siskin_spec"]
+	path = Siskin_spec
+	url = https://github.com/j3qq4hch/Siskin_spec.git
+[submodule "third_party/sokol"]
+	path = third_party/sokol
+	url = https://github.com/floooh/sokol.git
+[submodule "third_party/stb"]
+	path = third_party/stb
+	url = https://github.com/nothings/stb.git
+[submodule "third_party/sdl"]
+	path = third_party/sdl
+	url = https://github.com/libsdl-org/SDL.git
